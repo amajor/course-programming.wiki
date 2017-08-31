@@ -3,3 +3,8 @@
 ## Videos
 
 * [All about JavaScript](https://medium.freecodecamp.org/my-giant-javascript-basics-course-is-now-live-on-youtube-and-its-100-free-9020a21bbc27), by [Beau Carnes](https://medium.freecodecamp.org/@beaucarnes)
+
+## Podcasts
+
+* [Developer Tea](https://www.stitcher.com/podcast/developer-tea)
+* [JavaScript Jabber](https://devchat.tv/js-jabber)
