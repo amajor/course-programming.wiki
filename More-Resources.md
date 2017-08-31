@@ -8,3 +8,8 @@
 
 * [Developer Tea](https://www.stitcher.com/podcast/developer-tea)
 * [JavaScript Jabber](https://devchat.tv/js-jabber)
+
+## Documentation
+
+* [MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript)
+* [W3 Schools](https://www.w3schools.com/js/)
