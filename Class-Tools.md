@@ -6,6 +6,12 @@
   * Projects
 * Slack
 
-# Tools
+# Basic Dev Tools
 
-* Atom
+* Text Editor
+  * [Atom](http://atom.io) _([Alison](https://github.com/amajor)'s favorite)_
+  * [Cloud9](https://c9.io) _([Kendell](https://github.com/altereagle)'s favorite)_
+
+## More Useful Tools
+
+* CodePen
