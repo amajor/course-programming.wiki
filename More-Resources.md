@@ -13,3 +13,7 @@
 
 * [MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript)
 * [W3 Schools](https://www.w3schools.com/js/)
+
+## Articles & Posts
+
+* [A Gentler Introduction to Programming](https://medium.freecodecamp.org/a-gentler-introduction-to-programming-707453a79ee8)
