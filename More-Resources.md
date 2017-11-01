@@ -17,3 +17,9 @@
 ## Articles & Posts
 
 * [A Gentler Introduction to Programming](https://medium.freecodecamp.org/a-gentler-introduction-to-programming-707453a79ee8)
+
+## Twitter
+
+* [JavaScriptDaily](https://twitter.com/JavaScriptDaily)
+* Interested in React JS? Follow [Dan Abramov](https://twitter.com/dan_abramov)
+* Trusted, motivated developers on [XTeam](https://twitter.com/xteam)
