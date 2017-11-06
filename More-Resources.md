@@ -3,6 +3,7 @@
 ## Cheatsheets
 
 * [Dev Hints](https://devhints.io/) _(contains searchable cheatsheets)_
+* [Using your terminal](https://github.com/amajor/intro-to-programming/wiki/The-Terminal)
 
 ## Videos
 
