@@ -1,5 +1,9 @@
 # Resources
 
+## Cheatsheets
+
+* [Dev Hints](https://devhints.io/) _(contains searchable cheatsheets)_
+
 ## Videos
 
 * [All about JavaScript](https://medium.freecodecamp.org/my-giant-javascript-basics-course-is-now-live-on-youtube-and-its-100-free-9020a21bbc27), by [Beau Carnes](https://medium.freecodecamp.org/@beaucarnes)
