@@ -25,6 +25,7 @@
 * [A Gentler Introduction to Programming](https://medium.freecodecamp.org/a-gentler-introduction-to-programming-707453a79ee8)
 * Posts by [Brandon Morelli](https://codeburst.io/@bmorelli25) ([codeburst.io](https://codeburst.io))
 * [freeCodeCamp](https://medium.freecodecamp.org)
+* [Going out to eat and understanding the basics of Express.js](https://medium.freecodecamp.org/going-out-to-eat-and-understanding-the-basics-of-express-js-f034a029fb66) _(understanding your [server setup](https://github.com/amajor/intro-to-programming/wiki/Server-Setup))_
 
 ## Twitter
 
