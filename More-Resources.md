@@ -14,7 +14,7 @@
 
 * [Developer Tea](https://www.stitcher.com/podcast/developer-tea)
 * [JavaScript Jabber](https://devchat.tv/js-jabber)
-* [React Native Radio](https://itunes.apple.com/us/podcast/react-native-radio/id1058647602?mt=2) _(specifically about React Native, used for mobile apps)_
+* [React Native Radio](https://devchat.tv/react-native-radio) _(specifically about React Native, used for mobile apps)_
 
 ## Documentation
 
