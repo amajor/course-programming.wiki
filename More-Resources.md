@@ -39,3 +39,9 @@
 
 * [JavaScript: The Good Parts](https://www.amazon.com/JavaScript-Good-Parts-ebook/dp/B0026OR2ZY/ref=mt_kindle?_encoding=UTF8&me=) _(this is good if you want to know more about JavaScript)_
 * [The Phoenix Project](https://www.amazon.com/gp/product/B00AZRBLHO/ref=x_gr_w_glide?caller=Goodreads&callerLink=https://www.goodreads.com/book/show/17255186-the-phoenix-project&tag=x_gr_w_glide-20) _(it's interesting, but not necessary for someone new to dev world; this is a novel that walks through what DevOps and Kanban/Agile might look like)_
+
+## Collaboration
+
+* [GitHub](https://github.com/) - code sharing
+* [Teletype for Atom](https://teletype.atom.io/) - live code pairing
+* [Appear.in](https://appear.in/) - video chat (no installs required)
