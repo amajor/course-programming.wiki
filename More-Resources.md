@@ -28,6 +28,7 @@
 * [freeCodeCamp](https://medium.freecodecamp.org)
 * [Going out to eat and understanding the basics of Express.js](https://medium.freecodecamp.org/going-out-to-eat-and-understanding-the-basics-of-express-js-f034a029fb66) _(understanding your [server setup](https://github.com/amajor/intro-to-programming/wiki/Server-Setup))_
 * [Let's Talk About Variables and Why You Should Use Them in JavaScript](https://medium.freecodecamp.org/lets-talk-about-variables-and-why-you-should-use-them-in-javascript-92d8c661a5b)
+* [JavaScript — The difference between ForEach, and For…In](https://codeburst.io/javascript-the-difference-between-foreach-and-for-in-992db038e4c2)
 
 ## Twitter
 
