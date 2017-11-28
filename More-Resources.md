@@ -21,6 +21,7 @@
 * [MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript)
 * [W3 Schools](https://www.w3schools.com/js/)
 * [Can I Use?](https://caniuse.com/#home)
+* [Git Flight Rules](https://github.com/k88hudson/git-flight-rules)
 
 ## Articles & Posts
 
