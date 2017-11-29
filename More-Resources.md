@@ -38,6 +38,10 @@
 
 * [Learn CSS Grid in 5 Minutes](https://medium.freecodecamp.org/learn-css-grid-in-5-minutes-f582e87b1228)
 
+### General Inspiration
+
+* [How I (re)built the Medium clap effect — and what I got out of the experiment.](https://medium.freecodecamp.org/how-i-re-built-the-medium-clap-effect-and-what-i-got-out-of-the-experiment-991672995fdf)
+
 ## Twitter
 
 * [JavaScriptDaily](https://twitter.com/JavaScriptDaily)
