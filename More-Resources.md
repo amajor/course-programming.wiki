@@ -41,6 +41,7 @@
 ### General Inspiration
 
 * [How I (re)built the Medium clap effect — and what I got out of the experiment.](https://medium.freecodecamp.org/how-i-re-built-the-medium-clap-effect-and-what-i-got-out-of-the-experiment-991672995fdf)
+* [Mastering Programming](https://www.prod.facebook.com/notes/kent-beck/mastering-programming/1184427814923414)
 
 ## Twitter
 
